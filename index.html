@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>水餃中央廚房管理系統 Demo</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <aside class="sidebar">
+    <h1>水餃中央廚房</h1>
+    <p class="muted">Netlify 靜態展示版</p>
+    <nav>
+      <button data-page="dashboard" class="active">總覽</button>
+      <button data-page="products">食品種類</button>
+      <button data-page="factory">中央庫存/生產</button>
+      <button data-page="stores">店面訂貨</button>
+      <button data-page="sales">店面銷售</button>
+      <button data-page="logistics">物流配送</button>
+      <button data-page="promos">促銷活動</button>
+      <button data-page="logs">操作紀錄</button>
+    </nav>
+  </aside>
+  <main>
+    <header class="topbar">
+      <div>
+        <strong>老闆後台</strong><br><span class="muted">庫存、產量、銷售、成本、訂單與配送</span>
+      </div>
+      <button id="resetBtn">重置 Demo 資料</button>
+    </header>
+    <section id="app"></section>
+  </main>
+<script src="app.js"></script>
+</body>
+</html>
